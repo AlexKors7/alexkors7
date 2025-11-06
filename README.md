@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou Alex Kors Vidsiuna ou simplesmente Alex 
+# Olá, eu sou Alex Kors Vidsiuna ou simplesmente Alex 
 
 Sou Biólogo, professor de Morfologia Humana (desde as células até os órgãos do corpo humano) e comecei meus estudos e pesquisas voltadas para a área de Tecnologia (IA, Ciência de Dados e Programação. Busco desenvolver soluções inovadoras para o Ensino.
 

@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Olá, eu sou Alex Kors Vidsiuna ou simplesmente Alex 
 
-<!--
-**AlexKors7/alexkors7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou Biólogo, professor de Morfologia Humana (desde as células até os órgãos do corpo humano) e comecei meus estudos e pesquisas voltadas para a área de Tecnologia (IA, Ciência de Dados e Programação. Busco desenvolver soluções inovadoras para o Ensino.
 
-Here are some ideas to get you started:
+## 💻 Tecnologias
+- Inteligência Artificial (IA)
+- Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Projetos
+[Neuro-Sci: Neurociência para Mentes Curiosas](link1)
+
+
+## 📞 Contato
+- [LinkedIn](https://www.linkedin.com/in/alexkors-012345678910111213/)
+- [E-mail](akvidsiunas@yahoo.com.br)
+
+---
+
+✨ Atualizado em 2025
